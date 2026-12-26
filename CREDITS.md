@@ -31,6 +31,21 @@ The player figures (`src/ui/room/figure-*.webp`) and the four suit symbols
   1969.160, released under CC0. The reverse, cut out and brightened:
   https://www.clevelandart.org/art/1969.160
 
+## The places (`src/ui/places/`)
+
+Paintings, made smaller, brighter and slightly out of focus:
+
+- Amsterdam: Jan Wijnants, "Herengracht, Amsterdam", c. 1661, Cleveland Museum of Art 1964.419, CC0:
+  https://www.clevelandart.org/art/1964.419
+- Venice: Bernardo Bellotto, "Piazza San Marco, Venice", c. 1740, Cleveland Museum of Art 1962.169, CC0:
+  https://www.clevelandart.org/art/1962.169
+- Paris: Alexandre-Georges Roux, "Fête de nuit à l'Exposition universelle de 1889, sous la tour Eiffel",
+  1889, Musée Carnavalet P1994, public domain, from Wikimedia Commons
+- Colosseum: Franz Ludwig Catel, "Inside the Colosseum", c. 1823, Art Institute of Chicago 2013.1094,
+  public domain, from Wikimedia Commons
+- Pantheon: Giovanni Paolo Panini, "Interior of the Pantheon, Rome", 1747, Cleveland Museum of Art
+  1974.39, CC0: https://www.clevelandart.org/art/1974.39
+
 ## Fonts (`src/ui/fonts/`)
 
 Marcellus, Merienda and Fraunces, all under the SIL Open Font License 1.1. The
