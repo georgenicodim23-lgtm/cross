@@ -26,10 +26,9 @@ The player figures (`src/ui/room/figure-*.webp`) and the four suit symbols
   https://polyhaven.com/a/velour_velvet
 - Table edge: "Black Walnut Veneer 01" from Poly Haven, CC0. Coloured darker:
   https://polyhaven.com/a/black_walnut_veneer_01
-- Dealer coin: "Noble: Edward III Standing in Ship with Shield of Arms (obverse);
-  Ornamental Cross with Lis Terminals (reverse)", 1351, Cleveland Museum of Art
-  1969.160, released under CC0. The reverse, cut out and brightened:
-  https://www.clevelandart.org/art/1969.160
+- Gold coin: United States 20 dollars, Liberty Head pattern, 1849, National Numismatic Collection,
+  marked "Public domain" on Wikimedia Commons. Cut out and coloured a brighter gold:
+  https://commons.wikimedia.org/wiki/File:NNC-US-1849-G$20-Liberty_Head_(Twenty_D.)_obverse_(cropped).jpg
 
 ## The places (`src/ui/places/`)
 
