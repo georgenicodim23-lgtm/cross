@@ -45,6 +45,17 @@ Paintings, made smaller, brighter and slightly out of focus:
 - Pantheon: Giovanni Paolo Panini, "Interior of the Pantheon, Rome", 1747, Cleveland Museum of Art
   1974.39, CC0: https://www.clevelandart.org/art/1974.39
 
+## Sounds (`src/ui/sounds/`)
+
+- Song: Johann Sebastian Bach, Aria from the Goldberg Variations, played by Kimiko Ishizaka for the
+  Open Goldberg Variations, CC0. Made quieter and more even:
+  https://archive.org/details/The_Open_Goldberg_Variations-11823
+- Cards, chips, coins and plucked strings: "Casino Audio", "RPG Sounds" and "Music Jingles" by Kenney
+  (www.kenney.nl), all CC0. Trimmed, evened out and some of them joined together:
+  https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips
+  https://opengameart.org/content/50-rpg-sound-effects
+  https://opengameart.org/content/85-short-music-jingles
+
 ## Fonts (`src/ui/fonts/`)
 
 Marcellus, Merienda and Fraunces, all under the SIL Open Font License 1.1. The
