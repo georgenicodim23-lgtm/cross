@@ -45,6 +45,137 @@ Paintings, made smaller, brighter and slightly out of focus:
 - Pantheon: Giovanni Paolo Panini, "Interior of the Pantheon, Rome", 1747, Cleveland Museum of Art
   1974.39, CC0: https://www.clevelandart.org/art/1974.39
 
+## Table cloths, table edges, card backs, faces and medals
+
+In `src/ui/felts/`, `src/ui/rims/`, `src/ui/backs/`, `src/ui/faces/` and `src/ui/medals/`. All cropped and
+made smaller, most of them also mirrored, brightened or coloured. The faces named after a card
+(such as `rosu-4`) are cut from the traditional cards above.
+
+From Poly Haven, CC0:
+
+- felts/velvet: https://polyhaven.com/a/velour_velvet
+- felts/denim, backs/denim: https://polyhaven.com/a/denim_fabric_04
+- felts/picnic: https://polyhaven.com/a/gingham_check
+- felts/leather: https://polyhaven.com/a/brown_leather
+- felts/parquet: https://polyhaven.com/a/herringbone_parquet
+- felts/stone, rims/marble: https://polyhaven.com/a/marble_01
+- felts/slate: https://polyhaven.com/a/grey_cartago_03
+- felts/jacquard, backs/gold: https://polyhaven.com/a/floral_jacquard
+- rims/cherry: https://polyhaven.com/a/cherry_veneer
+- rims/rosewood: https://polyhaven.com/a/rosewood_veneer1
+- rims/blackoak: https://polyhaven.com/a/black_oak_veneer
+- rims/maple: https://polyhaven.com/a/white_maple_veneer
+- rims/lacquer: https://polyhaven.com/a/lacquered_cherry_wood
+- rims/gilt: https://polyhaven.com/a/romantic_veneer
+- rims/hide, backs/leather: https://polyhaven.com/a/fabric_leather_01
+
+From the Cleveland Museum of Art, CC0:
+
+- felts/leaves: Silk Damask Fragment, 1500s
+  https://www.clevelandart.org/art/1946.405.a
+- felts/bluesilk, backs/blue: Length of Silk Damask, late 1600s - early 1700s
+  https://www.clevelandart.org/art/1953.289
+- felts/magenta, backs/magenta: Length of Silk Damask, late 1600s
+  https://www.clevelandart.org/art/1953.290
+- felts/tulip, backs/tulip: Tulip, 1875
+  https://www.clevelandart.org/art/1937.579
+- felts/ikat, backs/ikat: Length of silk velvet ikat, 1875–1900
+  https://www.clevelandart.org/art/2006.153
+- felts/kennet, backs/kennet: Kennet, c 1920
+  https://www.clevelandart.org/art/1937.698
+- felts/cope: Priest's Red Cope, Orphrey and Hood, late 1500s - early 1600s
+  https://www.clevelandart.org/art/1995.106
+- felts/ogival, backs/ogival: Ogival lattice with horizontal design, 1600–1650
+  https://www.clevelandart.org/art/1916.1679
+- felts/suns, backs/suns: Brocaded velvet cover with sunbursts, early 1600s
+  https://www.clevelandart.org/art/2008.146
+- felts/lotto, backs/lotto: Classical Turkish Carpet with the Lotto Pattern, 1600–1650
+  https://www.clevelandart.org/art/2015.61
+- felts/dancers, backs/dancers: Lampas with dancers and musicians, 1600–1650
+  https://www.clevelandart.org/art/1953.17
+- felts/lotus, backs/lotus: Silk Damask, 1400s
+  https://www.clevelandart.org/art/1918.188
+- felts/peony, backs/peony: Peony, 1920
+  https://www.clevelandart.org/art/1937.700
+- backs/green: Silk Damask Textiles, 1450–1599
+  https://www.clevelandart.org/art/1954.292
+- backs/vase: Fragment of Silk Damask Textile, 1500s
+  https://www.clevelandart.org/art/1953.481
+- backs/marigold: Marigold, 20th century
+  https://www.clevelandart.org/art/1937.699
+- backs/lily: Wool Damask, 1600s–1700s
+  https://www.clevelandart.org/art/1918.304
+- backs/garden: Chasuble, 1700s
+  https://www.clevelandart.org/art/1916.1453
+- backs/phoenix: Brocade with Soaring Phoenixes among Clouds, 1100s–1200s
+  https://www.clevelandart.org/art/1994.292
+- backs/hares: Brocade with Hares, 1200s–mid-1300s
+  https://www.clevelandart.org/art/1991.113
+- backs/flames: Brocade with Lotus Flowers, 1200s–mid-1300s
+  https://www.clevelandart.org/art/1994.293
+- backs/orchard: Silk Brocade, late 1600s - early 1700s
+  https://www.clevelandart.org/art/1939.151.a
+- backs/quilt: Crazy Quilt, c. 1887–1900
+  https://www.clevelandart.org/art/2000.63
+- backs/sultan: Brocaded silk with foliate medallions from a kaftan, 1525–75
+  https://www.clevelandart.org/art/1924.741
+- backs/tent: Royal Round Tent made for Muhammad Shah (wall panel with one design unit), 1834–48
+  https://www.clevelandart.org/art/2014.388.3
+- faces/tiger: Tiger Family, late 1800s
+  https://www.clevelandart.org/art/1997.148
+- faces/fox: Ohara Koson: Dancing Fox, 1900–1910s
+  https://www.clevelandart.org/art/2016.546
+- faces/lion: Jean-Léon Gérôme: Lion on the Watch, c. 1885
+  https://www.clevelandart.org/art/1945.25
+- faces/king: Philippe de Champaigne: Portrait of King Charles II of England, 1653
+  https://www.clevelandart.org/art/1959.38
+- faces/lady: Corneille de Lyon: Portrait of a Woman, c. 1540
+  https://www.clevelandart.org/art/1942.48
+- faces/squire: Bartolomeo Veneto: Portrait of a Man, c. 1510s
+  https://www.clevelandart.org/art/1940.539
+- faces/countess: Cornelis Jonson: Portrait of a Woman, possibly Elizabeth Boothby, 1619
+  https://www.clevelandart.org/art/1973.185
+- faces/captain: Tanzio da Varallo: Portrait of a Man, c. 1620
+  https://www.clevelandart.org/art/1985.143
+- faces/duchess: Agnolo Bronzino: Portrait of a Woman, c. 1550
+  https://www.clevelandart.org/art/1972.121
+- faces/muse: Giovanni Domenico Tiepolo: Portrait of a Woman, 1762–70
+  https://www.clevelandart.org/art/1952.541
+- faces/mogul: Portrait of Emperor Alamgir (Aurangzeb), c. 1700
+  https://www.clevelandart.org/art/1944.498
+- faces/model: Amedeo Modigliani: Portrait of a Woman, c. 1917–18
+  https://www.clevelandart.org/art/1951.358
+- faces/knight: Paolo Veronese: Portrait of Agostino Barbarigo, after c. 1571
+  https://www.clevelandart.org/art/1928.16
+- faces/poet: Armand Guillaumin: Self-Portrait, c. 1872–74
+  https://www.clevelandart.org/art/1980.266
+- faces/officer: Thomas Sully: Portrait of Jean Terford David, 1813
+  https://www.clevelandart.org/art/1916.1979.1
+- faces/piper: Dirck Dircksz. Santvoort: Portrait of Elizabeth Spiegel, 1639
+  https://www.clevelandart.org/art/1975.81
+- faces/elephant: The Elephant of Maharana Jai Singh of Mewar (r. 1680–98) Catches a Horse by the Tail, c. 1680
+  https://www.clevelandart.org/art/2018.137
+- faces/artist: François LePage: Self-Portrait, 1824
+  https://www.clevelandart.org/art/2004.17
+- faces/dog: Dog with pups, c. 1780
+  https://www.clevelandart.org/art/1969.77
+- medals/bronze: Moritz Fürst: Medal Commemorating Commodore Oliver Hazard Perry (1785-1819) and the Battle of Lake Erie (obverse), 1813
+  https://www.clevelandart.org/art/1916.1868.a
+- medals/silver: Tetradrachm: Owl (reverse), 449–407 BCE
+  https://www.clevelandart.org/art/1916.992.b
+- medals/gold: Coin: Havishka (obverse), c. 106–149 CE
+  https://www.clevelandart.org/art/1999.227.a
+- medals/platinum: Filigree Disk Brooch with Central Boss, late 600s
+  https://www.clevelandart.org/art/2007.163
+- medals/diamond: Brooch, c. 1890–1910
+  https://www.clevelandart.org/art/2009.361
+- medals/admiral: Joseph Roettiers: Medal Commemorating the Founding of Saarlouis, 1688
+  https://www.clevelandart.org/art/1968.32
+- medals/grandAdmiral: Octagonal Pendant, 324–26 CE
+  https://www.clevelandart.org/art/1994.98.1
+- medals/legend: Pendant with Four-armed Green Vishnu on a lotus with Nagas, 1600s or 1700s
+  https://www.clevelandart.org/art/1915.340
+
 ## Sounds (`src/ui/sounds/`)
 
 - Song: Johann Sebastian Bach, Aria from the Goldberg Variations, played by Kimiko Ishizaka for the
