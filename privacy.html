@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#0b9250" />
     <meta name="robots" content="noindex" />
     <title>CROSS: Privacy</title>
-    <link rel="icon" href="data:," />
+    <link rel="icon" href="icon.png" />
     <style>
       body { margin: 0; padding: 24px 14px 48px; background: radial-gradient(circle at 50% 0, #17a35c, #06502c 70%) fixed; color: #fffdf3; font: 600 1.0625rem/1.55 Georgia, serif; }
       main { max-width: 44rem; margin: auto; padding: 8px clamp(16px, 5vw, 40px) 28px; border-radius: 18px; background: #0a7a43; box-shadow: 0 0 0 3px #ffc02e, 0 0 0 5px #4a2508, 0 14px 30px rgb(0 0 0 / 0.5); }
@@ -36,6 +36,7 @@
           <li><b>Contul de joc:</b> numele ales, figura sau poza ta, monedele, nivelul, modelele cumpărate, rangurile, rezultatele și istoricul meciurilor. Fără ele jocul nu te-ar recunoaște.</li>
           <li><b>Dacă intri cu Google:</b> Google ne trimite numărul contului tău și poate trimite și numele, adresa de email și poza. Păstrăm doar o amprentă a numărului, ca să te recunoaștem. Numele, emailul și poza de la Google nu le păstrăm.</li>
           <li><b>Dacă intri cu nume și parolă:</b> parola și codul de recuperare nu sunt păstrate ca text, ci doar ca amprente din care nu se pot citi.</li>
+          <li><b>Dacă plătești ceva:</b> ce ai cumpărat, numărul plății și dacă este valabilă. Datele cardului, adresa de email și alte date de plată le vede doar Stripe, nu și serverul jocului.</li>
           <li><b>În browserul tău:</b> o cheie care te ține în cont, setările și meciul început.</li>
         </ul>
         <p>Nu există reclame, nu urmărim ce faci pe alte site-uri și nu vindem date.</p>
@@ -45,6 +46,7 @@
         <ul>
           <li><b>Cloudflare</b> ține serverul jocului și datele de mai sus.</li>
           <li><b>GitHub</b> trimite pagina jocului.</li>
+          <li><b>Stripe</b> și firma sa <b>Link</b> primesc datele de plată doar dacă cumperi ceva pe bani. Le trimitem ce cumperi și numărul contului tău de joc. Ei păstrează datele plății cât le cere legea.</li>
           <li><b>Google</b> este contactat când deschizi fereastra de intrare în cont, fiindcă butonul vine de la ei.</li>
         </ul>
         <p>Ca orice site, ei primesc adresa ta IP când te conectezi și pot prelucra date și în afara Uniunii Europene.</p>
@@ -64,6 +66,7 @@
           <li><b>Your game account:</b> the name you chose, your figure or picture, coins, level, designs you bought, ranks, results and match history. Without these the game would not know you.</li>
           <li><b>If you sign in with Google:</b> Google sends us the number of your account and may also send your name, email address and picture. We only keep a fingerprint of the number, to recognise you. We do not keep the name, email or picture from Google.</li>
           <li><b>If you sign in with a name and password:</b> the password and the recovery code are not kept as text, only as fingerprints that cannot be read back.</li>
+          <li><b>If you pay for something:</b> what you bought, the number of the payment and whether it is valid. Only Stripe sees your card, email address and other payment details, not the game server.</li>
           <li><b>In your browser:</b> a key that keeps you signed in, your settings and a match you have started.</li>
         </ul>
         <p>There are no ads, we do not follow what you do on other sites, and we do not sell data.</p>
@@ -73,6 +76,7 @@
         <ul>
           <li><b>Cloudflare</b> runs the game server and holds the data above.</li>
           <li><b>GitHub</b> delivers the page of the game.</li>
+          <li><b>Stripe</b> and its company <b>Link</b> receive payment details only if you buy something with money. We send them what you buy and the number of your game account. They keep payment records for as long as the law asks.</li>
           <li><b>Google</b> is contacted when you open the sign-in window, because the button comes from them.</li>
         </ul>
         <p>Like any website, they receive your IP address when you connect, and they may process data outside the European Union.</p>
@@ -92,6 +96,7 @@
           <li><b>Dein Spielkonto:</b> den gewählten Namen, deine Figur oder dein Bild, Münzen, Level, gekaufte Designs, Ränge, Ergebnisse und den Spielverlauf. Ohne sie würde das Spiel dich nicht erkennen.</li>
           <li><b>Wenn du dich mit Google anmeldest:</b> Google schickt uns die Nummer deines Kontos und kann auch Name, E-Mail-Adresse und Bild mitschicken. Wir speichern nur einen Fingerabdruck der Nummer, um dich zu erkennen. Name, E-Mail und Bild von Google speichern wir nicht.</li>
           <li><b>Wenn du dich mit Name und Passwort anmeldest:</b> Passwort und Wiederherstellungscode werden nicht als Text gespeichert, sondern nur als Fingerabdrücke, aus denen man sie nicht zurücklesen kann.</li>
+          <li><b>Wenn du etwas bezahlst:</b> was du gekauft hast, die Nummer der Zahlung und ob sie gültig ist. Karte, E-Mail-Adresse und andere Zahlungsdaten sieht nur Stripe, nicht der Spielserver.</li>
           <li><b>In deinem Browser:</b> einen Schlüssel, der dich angemeldet hält, deine Einstellungen und ein begonnenes Spiel.</li>
         </ul>
         <p>Es gibt keine Werbung, wir verfolgen nicht, was du auf anderen Seiten tust, und wir verkaufen keine Daten.</p>
@@ -101,6 +106,7 @@
         <ul>
           <li><b>Cloudflare</b> betreibt den Spielserver und speichert die Daten oben.</li>
           <li><b>GitHub</b> liefert die Seite des Spiels aus.</li>
+          <li><b>Stripe</b> und dessen Unternehmen <b>Link</b> erhalten Zahlungsdaten nur, wenn du etwas mit Geld kaufst. Wir schicken ihnen, was du kaufst, und die Nummer deines Spielkontos. Zahlungsbelege behalten sie so lange, wie das Gesetz es verlangt.</li>
           <li><b>Google</b> wird kontaktiert, wenn du das Anmeldefenster öffnest, weil der Knopf von dort kommt.</li>
         </ul>
         <p>Wie bei jeder Website erhalten sie beim Verbinden deine IP-Adresse und können Daten auch außerhalb der Europäischen Union verarbeiten.</p>

@@ -12,7 +12,8 @@ the user Zákupák, each marked "Public domain" there (checked 2026-12-26):
 
 The William Tell card pattern dates from the 1830s. The photos show a later
 printing whose maker and date are not stated, so confirm the rights to that
-printing before selling the game.
+printing before selling the game. Checked again on
+2026-12-27: the pages only release the photos, and say nothing about the drawings.
 
 The player figures (`src/ui/room/figure-*.webp`) and the four suit symbols
 (`src/ui/room/suit-*.webp`) are cut from the same pictures.
@@ -184,6 +185,27 @@ Photos from the NASA Image and Video Library, cropped and recoloured. NASA does 
 - stars-1, stars-2: "Omega Centauri", NASA/JPL-Caltech/UCLA: https://images.nasa.gov/details/PIA13125
 - solar: "Slithering Prominence", NASA/GSFC/Solar Dynamics Observatory: https://images.nasa.gov/details/PIA22123
 - storm: "Intricate Clouds of Jupiter", JPL: https://images.nasa.gov/details/PIA21984
+
+Photos by the United States Marine Corps, public domain, cropped and recoloured, from Wikimedia Commons:
+
+- burst-1, burst-3, newyear: https://commons.wikimedia.org/wiki/File:USMC-06363.jpg
+- burst-2, newyear: https://commons.wikimedia.org/wiki/File:USMC-06467.jpg
+
+## Frames around pictures (`src/ui/borders/`)
+
+Photos of picture frames in The Metropolitan Museum of Art, CC0, cut to squares and tinted, from Wikimedia Commons:
+
+- 100: https://commons.wikimedia.org/wiki/File:Cassetta_frame_MET_DT317087.jpg
+- 5: https://commons.wikimedia.org/wiki/File:Cassetta_frame_MET_86M_128R2M.jpg
+- 30, storm: https://commons.wikimedia.org/wiki/File:Cassetta_frame_MET_86U_159r3m.jpg
+- 75: https://commons.wikimedia.org/wiki/File:Cassetta_frame_MET_86L_103r2m.jpg
+- 10, solar: https://commons.wikimedia.org/wiki/File:Cassetta_frame_MET_86W_198r3m.jpg
+- 250, newyear, galaxy: https://commons.wikimedia.org/wiki/File:Cassetta_frame_MET_86T_13R3m.jpg
+- 150: https://commons.wikimedia.org/wiki/File:Cassetta_frame_MET_86Y_191R2M.jpg
+- 20: https://commons.wikimedia.org/wiki/File:Cassetta_Frame_MET_86L_102r2m.jpg
+- 500: https://commons.wikimedia.org/wiki/File:Cassetta_frame_MET_86T_145r3m.jpg
+- 50: https://commons.wikimedia.org/wiki/File:Cassetta_frame_MET_86C_034r2m.jpg
+- 1000: https://commons.wikimedia.org/wiki/File:Cassetta_frame_MET_86U_161R2M.jpg
 
 ## Sounds (`src/ui/sounds/`)
 
