@@ -176,6 +176,15 @@ From the Cleveland Museum of Art, CC0:
 - medals/legend: Pendant with Four-armed Green Vishnu on a lotus with Nagas, 1600s or 1700s
   https://www.clevelandart.org/art/1915.340
 
+## Moving designs (`src/ui/live/`)
+
+Photos from the NASA Image and Video Library, cropped and recoloured. NASA does not endorse this game:
+
+- galaxy: "WISE Reveals a Hidden Star Cluster", NASA/JPL-Caltech/UCLA: https://images.nasa.gov/details/PIA13123
+- stars-1, stars-2: "Omega Centauri", NASA/JPL-Caltech/UCLA: https://images.nasa.gov/details/PIA13125
+- solar: "Slithering Prominence", NASA/GSFC/Solar Dynamics Observatory: https://images.nasa.gov/details/PIA22123
+- storm: "Intricate Clouds of Jupiter", JPL: https://images.nasa.gov/details/PIA21984
+
 ## Sounds (`src/ui/sounds/`)
 
 - Song: Johann Sebastian Bach, Aria from the Goldberg Variations, played by Kimiko Ishizaka for the
